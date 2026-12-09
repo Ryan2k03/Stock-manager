@@ -1,0 +1,57 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyNXkniEIkULWr/ka3jKPETd",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/Ryan2k03/Stock-manager/blob/main/stock-manager\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 1,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "QIVA4etpK5sO",
+        "outputId": "f1b1586b-49f0-4f3d-8532-4fc8222b1f2d"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Stock Manager\n",
+            " Sistema de gerenciamento de estoque\n",
+            "Desenvolvido em Python\n"
+          ]
+        }
+      ],
+      "source": [
+        "print(\"Stock Manager\")\n",
+        "print(\"Sistema de gerenciamento de estoque\")\n",
+        "print(\"Desenvolvido em Python\")"
+      ]
+    }
+  ]
+}
